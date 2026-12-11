@@ -1,4 +1,4 @@
-public class Point {
+public class Point implements Printable {
     // x and y coordinates, distance from (0,0)
    private double x;
     private double y;
@@ -7,10 +7,6 @@ public class Point {
     public Point(double x, double y){
         this.x = x;
         this.y = y;
-        this.findDistance();
-    }
-
-    private void findDistance(){
         this.distanceFromO = Math.hypot(this.x, this.y);
     }
 
@@ -25,8 +21,7 @@ public class Point {
     public String toString(){
         String x = Double.toString(this.x);
         String y = Double.toString(this.y);
-        String coords = "("+x+","+y+")";
-        return coords;}
+        return "("+x+","+y+")";}
 
     public void setX(double newX){this.x = newX;}
     public void setY(double newY){this.y = newY;}

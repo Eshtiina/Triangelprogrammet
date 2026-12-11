@@ -5,4 +5,6 @@ public class RightAngledTriangle extends Triangle{
         this.pointB = new Point (pointA.getX(), pointA.getY() + edgeAB);
         this.pointC = new Point (pointA.getX() + edgeAC, pointA.getY());
         this.setTriangleAttributes();}
+
+
 }

@@ -11,8 +11,7 @@ public class ScaleneTriangle extends Triangle {
             this.pointC = new Point(3,0);}
     }
 
-    public boolean isScalene(){
+    private boolean isScalene(){
         if (edgeAB == edgeAC || edgeAB == edgeBC || edgeAC == edgeBC){return false;}
         else{return true;}}
-
 }

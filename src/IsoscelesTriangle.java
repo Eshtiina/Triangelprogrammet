@@ -5,5 +5,11 @@ public class IsoscelesTriangle extends Triangle{
         this.pointC = new Point (pointA.getX() + base, pointA.getY());
         this.setTriangleAttributes();
     }
+
+    @Override
+    public String toString(){
+        double baseAngle = this.getAngleA();
+        return super.toString() + " with a base angle: " + baseAngle + " degrees";
+    }
 }
 

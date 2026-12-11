@@ -1,6 +1,6 @@
-public class Line{
-    Point startPoint;
-    Point endPoint;
+public class Line implements Printable{
+    private Point startPoint;
+    private Point endPoint;
     private double xDifference;
     private double yDifference;
     private double length;
@@ -31,16 +31,6 @@ public class Line{
         String length = Double.toString(this.length);
         return length;}
 
-    public void setStartPoint(Point newPoint){
-        this.startPoint = newPoint;
-        this.setLineAttributes();}
-
-    public void setEndPoint(Point newPoint){
-        this.endPoint = newPoint;
-        this.setLineAttributes();}
-
-    public double getXDifference(){return this.xDifference ;}
-    public double getYDifference(){return this.yDifference;}
     public double getLength(){return this.length;}
     public double getAngle(){return this.angle;}
 }
